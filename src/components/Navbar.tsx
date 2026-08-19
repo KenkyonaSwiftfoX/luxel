@@ -1,7 +1,7 @@
-import { Show, UserButton } from "@clerk/tanstack-react-start";
-import { Link } from "@tanstack/react-router";
-import { LogIn } from "lucide-react";
-import { usePostHog } from "posthog-js/react";
+import {Show, UserButton} from "@clerk/tanstack-react-start";
+import {Link} from "@tanstack/react-router";
+import {LogIn} from "lucide-react";
+import {usePostHog} from "posthog-js/react";
 
 const Navbar = () => {
     const posthog = usePostHog();
@@ -10,7 +10,7 @@ const Navbar = () => {
         <nav className="navbar">
             <div className="brand">
                 <div className="mark">
-                    <div className="glyph" />
+                    <div className="glyph"/>
                 </div>
                 <Link to="/">
                     <span>Luxel</span>

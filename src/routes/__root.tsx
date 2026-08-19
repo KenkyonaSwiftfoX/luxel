@@ -6,15 +6,16 @@ import {
 import {TanStackRouterDevtoolsPanel} from '@tanstack/react-router-devtools'
 import {TanStackDevtools} from '@tanstack/react-devtools'
 
-import ClerkProvider from '../integrations/clerk/provider'
+import { ClerkProvider } from '@clerk/tanstack-react-start'
 
-import Crosshair from "#/components/Crosshair";
-import Navbar from "#/components/Navbar";
 import TanStackQueryDevtools from '../integrations/tanstack-query/devtools'
 
 import appCss from '../styles.css?url'
 
 import type {QueryClient} from '@tanstack/react-query'
+import Navbar from "#/components/Navbar";
+import Crosshair from "#/components/Crosshair";
+
 
 interface MyRouterContext {
     queryClient: QueryClient
