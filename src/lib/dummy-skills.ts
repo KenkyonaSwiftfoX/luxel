@@ -1,0 +1,67 @@
+export const dummySkills: SkillRecord[] = [
+    {
+        id: "skill-001",
+        title: "Écrire du code",
+        slug: "write-code",
+        description:
+            "Générer des extraits de code TypeScript épurés et créer des structures de base pour les modèles d'applications courants.",
+        category: "Développement",
+        tags: ["typescript", "react", "boilerplate"],
+        installCommand: "npx luxel add write-code",
+        createdAt: "2026-04-14T09:30:00.000Z",
+        authorClerkId: "user_2a1b3c4d",
+        authorEmail: "dev1@example.com",
+    },
+    {
+        id: "skill-002",
+        title: "Refactoring sécurisé",
+        slug: "refactor-safely",
+        description:
+            "Améliorer la structure tout en préservant le comportement grâce à des modifications ciblées et à faible risque.",
+        category: "Qualité du code",
+        tags: ["refactor", "maintainability", "clean-code"],
+        installCommand: "npx luxel add refactor-safely",
+        createdAt: "2026-04-14T09:45:00.000Z",
+        authorClerkId: "user_5e6f7g8h",
+        authorEmail: "dev2@example.com",
+    },
+    {
+        id: "skill-003",
+        title: "Optimisation de la couverture de tests",
+        slug: "test-coverage-boost",
+        description:
+            "Créer des cas de test unitaires et d'intégration pour les cas limites et les tests de régression.",
+        category: "Tests",
+        tags: ["vitest", "testing-library", "coverage"],
+        installCommand: "npx luxel add test-coverage-boost",
+        createdAt: "2026-04-14T10:00:00.000Z",
+        authorClerkId: "user_9i0j1k2l",
+        authorEmail: "dev3@example.com",
+    },
+    {
+        id: "skill-004",
+        title: "Générateur de contrats API",
+        slug: "api-contract-builder",
+        description:
+            "Rédiger des ébauches de contrats de requête et de réponse pour les points de terminaison REST.",
+        category: "Backend",
+        tags: ["api", "zod", "contracts"],
+        installCommand: "npx luxel add api-contract-builder",
+        createdAt: "2026-04-14T10:15:00.000Z",
+        authorClerkId: "user_3m4n5o6p",
+        authorEmail: "dev4@example.com",
+    },
+    {
+        id: "skill-005",
+        title: "Optimiseur de performances",
+        slug: "performance-tuner",
+        description:
+            "Analyse des performances de rendu et optimisation des calculs côté client.",
+        category: "Optimisation",
+        tags: ["profiling", "memoization", "web-vitals"],
+        installCommand: "npx luxel add performance-tuner",
+        createdAt: "2026-04-14T10:30:00.000Z",
+        authorClerkId: "user_7q8r9s0t",
+        authorEmail: "dev5@example.com",
+    },
+];
