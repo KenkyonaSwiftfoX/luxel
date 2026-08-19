@@ -14,6 +14,7 @@ import type {SkillRecord} from "#/lib/dummy-skills";
 type SkillCardProps = SkillRecord;
 
 const SkillCard = ({
+                       id,
                        createdAt,
                        description,
                        installCommand,
@@ -32,9 +33,8 @@ const SkillCard = ({
             setCopied(true);
             setTimeout(() => setCopied(false), 2000);
             posthog?.capture("install_command_copied", {
-                skill_title: title,
-                skill_category: category,
-                install_command: installCommand,
+                skill_id: id,
+                tag_count: tags.length,
             });
         } catch {
             setCopied(false);
@@ -103,8 +103,8 @@ const SkillCard = ({
                             className="open"
                             title={`Open ${title}`}
                             onClick={() => posthog?.capture("skill_opened", {
-                                skill_title: title,
-                                skill_category: category
+                                skill_id: id,
+                                tag_count: tags.length,
                             })}
                         >
                             <span>Open</span>
