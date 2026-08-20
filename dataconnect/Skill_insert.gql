@@ -1,0 +1,17 @@
+# Ce fichier vous permet de créer une mutation sans nom.
+# Une seule mutation non nommée est autorisée par fichier.
+mutation {
+  skill_insert(
+    data: {
+      id: "11111111222233334444555555555558"
+      authorClerkId: "user_3I97Xgr568nhPfanTQCX1ipdG4i"
+      createdAt: "2026-08-20T03:40:57.053Z"
+      description: "Analyse des performances de rendu et optimisation des calculs côté client."
+      installCommand: "npx luxel add performance-tuner"
+      promptConfig: "Vous êtes ingénieur spécialisé dans l'optimisation des performances."
+      tags: ["ai-agent", "engineering"]
+      title: "Optimiseur de performances"
+      usageExample: "Passez le code en revue et l'optimiser pour réduire les temps de chargement."
+    }
+  )
+}

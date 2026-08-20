@@ -13,3 +13,14 @@ __unconfig*
 todos.json
 .idea/
 .clerk/
+
+# firebase data connect
+.firebase
+dataconnect/.dataconnect
+# fichiers de test/export locaux
+data.txt
+user.json
+
+# fichiers de test/export locaux
+data.txt
+user.json
