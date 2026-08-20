@@ -1,0 +1,12 @@
+# Ce fichier vous permet de créer une mutation sans nom.
+# Une seule mutation non nommée est autorisée par fichier.
+mutation {
+  user_insert(
+    data: {
+      clerkId: "user_3I97Xgr568nhPfanTQCX1ipdG4i"
+      email: "halifa.anysse@gmail.com"
+      imageUrl: "https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2xoMy5nb29nbGV1c2VyY29udGVudC5jb20vYS9BQ2c4b2NJMEhRbEprQ2tUb0tfb0NLMDJoMmJWVUw2dWVDcmtDNEM1cXBYdG1IV1VweWdTS2c9czEwMDAtYyIsInMiOiJ0c3N6Q2lQYkhyZWtBbldLSVBoVUtaa2xrcldhdG5uWjg4RFVWL0tCQnpNIn0"
+      username: "anysse"
+    }
+  )
+}

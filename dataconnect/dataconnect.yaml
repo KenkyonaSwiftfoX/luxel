@@ -1,0 +1,13 @@
+specVersion: "v1"
+serviceId: "luxel-a0d50-service"
+location: "europe-west9"
+schemas:
+  - source: "./schema"
+    datasource:
+      postgresql:
+        database: "luxel-a0d50-database"
+        cloudSql:
+          instanceId: "luxel-a0d50-instance"
+          # schemaValidation: "STRICT"     # STRICT mode makes Postgres schema match Data Connect exactly.
+          # schemaValidation: "COMPATIBLE" # COMPATIBLE mode makes Postgres schema compatible with Data Connect.
+connectorDirs: ["./connectors"]

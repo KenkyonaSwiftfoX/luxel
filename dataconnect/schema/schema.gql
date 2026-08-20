@@ -1,0 +1,28 @@
+# 1. Table des utilisateurs
+type User @table(key: "clerkId") {
+    clerkId: String! @unique
+    email: String!
+    username: String
+    imageUrl: String
+}
+
+#2 Le tableau des compétences
+type Skill @table {
+    id: UUID! @default(expr: "uuidV4()"),
+
+    # Relation
+    author: User!
+
+    # Contenu des compétences
+    title: String!
+    description: String!
+    tags: [String!]!
+
+    # Aspects techniques
+    installCommand: String!
+    promptConfig: String!
+    usageExample: String!
+
+    # Métadonnées
+    createdAt: Timestamp! @default(expr: "request.time")
+}

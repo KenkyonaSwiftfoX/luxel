@@ -1,0 +1,19 @@
+# Ce fichier vous permet de rédiger une requête sans nom.
+# Une seule requête sans nom est autorisée par fichier.
+query {
+  skills {
+    author {
+      clerkId
+      email
+      username
+      imageUrl
+    }
+    title
+    description
+    tags
+    installCommand
+    promptConfig
+    usageExample
+    createdAt
+  }
+}
